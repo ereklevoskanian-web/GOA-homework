@@ -3,5 +3,5 @@ def main():
     if x % 2 == 0:
         print("even")
     else:
-        print("dd0")
+        print("false")
 main()

@@ -2,5 +2,5 @@
 # შეამოწმე, არის თუ არა ასაკი 13-დან 19-ის ჩათვლით.
 # დაბეჭდე შედეგი.
 
-age = int(input("what is your age"))
+age = int(input("what is your agea? "))
 print (f"{age>13 or age<19}")

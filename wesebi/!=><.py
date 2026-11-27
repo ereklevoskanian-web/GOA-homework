@@ -1,4 +1,4 @@
 # != ar udris.
-# = tolia.
+# == tolia.
 # > = metia
 # < naklebi
