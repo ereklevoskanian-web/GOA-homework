@@ -5,10 +5,10 @@ cvladi = input("you are student? ")
 fasi = float(input("ra girs es nivti? "))
 
 if fasi <= 0:
-    print ("Invalid price")
+    print("Invalid price")
 if cvladi == "yes" and fasi > 100:
-    print ("20% discount")
+    print("20% discount")
 if cvladi == "yes":
-    print ("10% discount")
+    print("10% discount")
 else:
-    print ("no discount")
+    print("no discount")
