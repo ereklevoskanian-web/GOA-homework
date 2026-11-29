@@ -1,4 +1,4 @@
-card = int(input("what is your card many"))
+card = int(input("what is your card many?"))
 age = int(input("what is your age? "))
 
 if age <= 7:
