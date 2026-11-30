@@ -21,3 +21,11 @@ if card > 10:
     print("very lot")
 elif card <= 5:
     print("normal")
+
+# 4 
+name = input("what is your name? ")
+age = int(input("what is your age? "))
+if name == "erekle" and age > 30:
+    print("accept")
+else:
+    print("no accept")
