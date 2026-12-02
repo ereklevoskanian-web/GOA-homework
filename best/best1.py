@@ -99,4 +99,75 @@ if num4 % num5 == 0:
         print("num4 % num5 == 0")
 else:
     print("?")
-        
+
+# 3 
+point = int(input("waht is your point? "))
+if point > 50:
+    if point < 40:
+        print("not good")
+    elif point > 50 and point < 59:
+        print("normal")
+    elif point > 60 and point < 69:
+        print("good")
+    elif point > 70 and point < 79:
+        print("nice")
+    elif point > 80 and point < 100:
+        print("very nice")
+    else:
+        print("nah")
+point1 = int(input("waht is your point? "))
+name = input("waht is your name? ")
+if point > 70 and name >= "erekle":
+    if point > 80 and name == "gio":
+        print("good")
+    elif point < 50 and name == "lasa":
+        print("not")
+    elif point > 90 and point < 100 and name == "erekle":
+        print("very nice")
+    else:
+        print("dont")
+if point > 50 and name == "gio":
+    if point > 100 and name == "gio":
+        print(not False)
+    elif point > 80 and name == "sandro":
+        print(not True)
+name = input("waht is your name? ")
+name1 = input("waht is your name? ")
+if name > name1:
+    if name < name1:
+        print(not False)
+    elif name == name1:
+        print(not True)
+    elif name > name1:
+        print(not False)
+    elif name >= name1:
+        print(not True)
+    elif name <= name1:
+        print(not False)
+    elif name1 >= name:
+        print(not True)
+    else:
+        print("??")
+else:
+    print("back")
+# 4 
+money = int(input("waht is your money? "))
+dad_name = input("waht is your dad name? ")
+if money > 70 and dad_name == "lasa":
+    if money > 150 and dad_name == "mishka":
+        print("relax")
+    elif money > 80:
+        print("ok")
+    elif dad_name == "saba":
+        print("okey")
+    elif dad_name == "erekle" and money > 500:
+        print("oh me god")
+    elif money > 700:
+        print("good good")
+    elif dad_name == "gio":
+        print("ok ok")
+    else:
+        print("bayyy")
+else:
+    print("nice nice")
+
