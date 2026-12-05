@@ -3,21 +3,17 @@
 num = int(input("what is your num? "))
 if num > 0:
     if num % 2 == 0:
-        print("luwia")
-    elif num % 2 == 1:
-        print("kentia")
-    elif num % 2 == 0:
         print("Positive Even")
     elif num % 2 == 1:
         print("Positive Odd") 
-    elif num % 2 == 0:
-        print("luwia")
-    elif num % 2 == 1:
-        print("kentia")
-        print("Negative Even " or "Negative Odd")
-    elif num == 0 :
-        print("Zero")
-
     
+elif num < 0:
+    if num % 2 == 0:
+        print("negative even")
+    elif num % 2 == 1:
+        print("negative 0dd")
+
+else:
+    print("zero")
 
     

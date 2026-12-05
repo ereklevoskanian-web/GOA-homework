@@ -2,13 +2,9 @@
 
 correct_username = "admin"
 correct_pasword = "1234"
-if correct_username == "admin":
-    correct_pasword == "12345"
+if correct_username == "admin"and correct_pasword == "12345":
     print("Welcome")
-    if correct_pasword != 12345:
+elif correct_pasword != "12345":
         print("Wrong pasword")
-    if correct_username != "admin":
+elif correct_username != "admin":
         print("Wrong username")
-
-
-    

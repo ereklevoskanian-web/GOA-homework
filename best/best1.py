@@ -171,3 +171,40 @@ if money > 70 and dad_name == "lasa":
 else:
     print("nice nice")
 
+# 4
+qula = int(input("what is your qula? "))
+name_mom = input("waht is your mom name? ")
+if qula > 80 and name_mom == "lali":
+    if qula < 70 and name_mom == "lizi":
+        print("good boy")
+    elif qula > 100 and name_mom == "natia":
+        print("good luck")
+    elif qula > 90 and qula < 100 and name_mom == "ammm":
+        print("mokleddd")
+    elif name_mom == "vinme":
+        print("oimee")
+else:
+    print("???????")
+# % nastiani gayofa 
+# // unasto gayofa
+
+# if block = qvevit weria
+# age = int(input("waht is your age?"))
+# num = int(input("waht is your num?"))
+# if age > 50 and num > 50
+#   if num > 50 and age < 20
+        # print("good")
+
+# and - და 
+# if - თუ 
+# elif - სხვა შემთხვევაში
+# else - სხვა შემთხვევაში, იწერება იმ დროს როცა if და elif- ში, არცერთში არ წერია სწორი პასუხი
+
+# true - ჭეშმარიტი 
+# false - არასწორი
+# not - not არის ფუნქცია რომელიც შექმნილია მხოლოდ true და false - სთვის მაგალითად თუ დავწერთ (not False)- true და (not True)- false. 
+# .... == 1 = kenti 
+# .... == 0 = luwi
+# > - მეტია, <- ნაკლებია, == - ტოლია, %- ნაშთიანი გაყოფა, //- უნაშთო გაყოფა. 
+
+

@@ -7,5 +7,5 @@ if gamotana > balance:
 else:
     if gamotana > 0:
         print(balance - gamotana)
-    if gamotana < 0:
+    else:
         print("Invalid amount")

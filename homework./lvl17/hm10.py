@@ -13,4 +13,4 @@ if num > 30:
     else:
         print("score(F)")
 
-# tu if bloki aris araswori signit arsebul kodebs ar seexeba da mtlianad gamotovebs im kodebs romelic weria if bloksi.
+# tu if bloki aris araswori, signit arsebul kodebs ar seexeba da mtlianad gamotovebs im kodebs romelic weria if bloksi.
